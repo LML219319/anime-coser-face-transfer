@@ -1,6 +1,6 @@
 interface:
-  display_name: "二次元换脸写真"
-  short_description: "素材1锁脸、素材2还原整体，多层精细合成精修的COSER写真"
+  display_name: "二次元COSER写真拍摄"
+  short_description: "素材1锁脸、素材2锁定为固定图片还原整体，多层精细合成精修的COSER写真"
   default_prompt: "使用 $anime-coser-face-transfer 帮我完成……"
 
 policy:
